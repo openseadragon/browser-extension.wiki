@@ -4,6 +4,7 @@
 1. Make sure the `openseadragon.github.com` folder is up to date and on the latest master.
 1. `grunt publish`
 1. Commit and push.
+1. You can test it at https://openseadragon.github.io/openseadragonizer/?img=https://i.imgur.com/q406aHD.jpg
 
 ## Chrome 
 
