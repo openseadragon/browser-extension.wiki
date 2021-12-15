@@ -10,7 +10,7 @@
 
 1. Make sure the project is up to date and that you have the latest master.
 1. `grunt build`.
-1. Go to https://chrome.google.com/webstore/developer/edit/lbjfeiidhldnfohmhnnnjgcmgjbnibgd?authuser=1#
+1. Go to https://chrome.google.com/webstore/developer/edit/lbjfeiidhldnfohmhnnnjgcmgjbnibgd
 1. Upload `webextension.zip`
 1. Hit the publish button.
 
